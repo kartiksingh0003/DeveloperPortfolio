@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartik Singh | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-light: #273549;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0b1220 0%, #172554 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 3.25rem 0 2.75rem;
+    }
+
+    .badge-batch {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .header-meta {
+      margin-top: 0.45rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    nav {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    nav a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Sections */
+    main {
+      padding: 2.5rem 0 3.5rem;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .skill-badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .project-card h3 {
+      font-size: 1.15rem;
+      color: #ffffff;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      background: var(--surface-light);
+      color: var(--text);
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .btn-link {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+    }
+
+    .btn-link:hover {
+      opacity: 0.9;
+      text-decoration: none;
+    }
+
+    /* Contact */
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1.2rem;
+      flex: 1 1 240px;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge-batch">BCA 1st Year &bull; Batch 2026–2029</span>
+      <h1>Kartik Singh</h1>
+      <p class="header-meta">
+        Roll No: 2601060075 &bull; K.R. Mangalam University
+      </p>
+      <nav aria-label="Primary Navigation">
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I am Kartik Singh, a first-year Bachelor of Computer Applications (BCA) student at
+          K.R. Mangalam University passionate about Linux systems, shell automation, and
+          full-stack web development. I enjoy building clean, responsive web interfaces and
+          learning how software tools work end to end—from terminal workflows and REST APIs to
+          deployed web applications.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-badge">Linux CLI</span>
+        <span class="skill-badge">Bash Shell Scripting</span>
+        <span class="skill-badge">Git &amp; GitHub</span>
+        <span class="skill-badge">REST APIs (curl &amp; jq)</span>
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3 (Flexbox &amp; Grid)</span>
+        <span class="skill-badge">C Programming</span>
+        <span class="skill-badge">Markdown Documentation</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <h3>DeveloperPortfolio</h3>
+            <p>
+              Beginner Developer Ecosystem Capstone combining Linux hardware profiling,
+              automated Bash system &amp; backup scripts, GitHub &amp; JSONPlaceholder REST API
+              integration, career roadmap, and GitHub Pages hosting.
+            </p>
+          </div>
+          <div>
+            <div class="project-tags" style="margin-bottom: 0.85rem;">
+              <span class="tag">Linux</span>
+              <span class="tag">Bash</span>
+              <span class="tag">Git</span>
+              <span class="tag">REST API</span>
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <a class="btn-link" href="https://github.com/kartiksingh0003/DeveloperPortfolio" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>Kartik.verse</h3>
+            <p>
+              Responsive multi-section personal portfolio built with pure HTML5 and CSS3
+              using Flexbox, CSS Grid, and keyframe animations.
+            </p>
+          </div>
+          <div>
+            <div class="project-tags" style="margin-bottom: 0.85rem;">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+            <a class="btn-link" href="https://github.com/kartiksingh0003/kartik.verse" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>CampusBite</h3>
+            <p>
+              Responsive campus and hostel food delivery landing page designed with semantic
+              HTML5, CSS Grid, and accessible navigation.
+            </p>
+          </div>
+          <div>
+            <div class="project-tags" style="margin-bottom: 0.85rem;">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">UI Design</span>
+            </div>
+            <a class="btn-link" href="https://github.com/kartiksingh0003/project-html" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <div class="contact-item">
+          <span>Email</span>
+          <a href="mailto:kartiksingh03333@gmail.com">
+            kartiksingh03333@gmail.com
+          </a>
+        </div>
+        <div class="contact-item">
+          <span>GitHub</span>
+          <a href="https://github.com/kartiksingh0003" target="_blank" rel="noopener noreferrer">
+            https://github.com/kartiksingh0003
+          </a>
+        </div>
+        <div class="contact-item">
+          <span>LinkedIn</span>
+          <a href="https://www.linkedin.com/in/kartik-singh-aab720430" target="_blank" rel="noopener noreferrer">
+            https://www.linkedin.com/in/kartik-singh-aab720430
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Kartik Singh &bull; Built for DeveloperPortfolio Capstone
+    </div>
+  </footer>
+</body>
+</html>
