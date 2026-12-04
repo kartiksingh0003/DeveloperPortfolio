@@ -1,0 +1,21 @@
+============================================================
+SYSTEM INFORMATION REPORT
+Name: Kartik Singh | Roll No: 2601060075 | Date: Fri Dec  4 13:31:21 UTC 2026
+============================================================
+
+CPU Information:
+  Model : AMD EPYC 7763 64-Core Processor
+  Cores : 2
+
+Memory Information:
+  Total: 7.8Gi | Used: 2.0Gi
+
+Top 3 Processes by CPU Usage:
+  PID    %CPU  COMMAND
+  1726   1.6   MainThread
+  1703   0.2   MainThread
+  2026   0.1   MainThread
+
+============================================================
+Report generated successfully.
+============================================================
