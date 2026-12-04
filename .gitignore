@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+pycache/
+*.pyc
+*.pyo
+
+# Environment & secrets
+.env
+.env.*
+
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
